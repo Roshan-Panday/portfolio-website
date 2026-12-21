@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+
+# Environment variables (keep .env.example tracked)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Local & editor artifacts
+*.local
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives
+*.zip
+*.tar.gz
+
+# Internal logs, agent state & unused root assets
+build_output.txt
+.agents/
+ORIGINAL_REQUEST.md
+PROJECT.md
+TEST_INFRA.md
+TEST_READY.md
+ingite node.png

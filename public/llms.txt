@@ -1,0 +1,26 @@
+# Roshan Panday — System Architect & Full-Stack Developer
+
+> Personal portfolio, interactive systems showcase, and freelance engineering studio of Roshan Panday (New Delhi, India).
+
+## Identity & Contact
+- **Name:** Roshan Panday
+- **Role:** System Architect & Full-Stack Developer
+- **Location:** New Delhi, India
+- **Email:** pandayroshan99@gmail.com
+- **GitHub:** https://github.com/Roshan-Panday
+- **Canonical URL:** https://roshan-panday.github.io/portfolio-website/
+
+## Primary Routes (HashRouter)
+- **Home (`/#/`):** Editorial portfolio with 4 live themes (`Midnight Ice`, `Cyber Aurora`, `Solar Obsidian`, `Velvet Prism`) and toggleable Classic Experience with 4 interaction modes (`Aurora Protocol`, `Prism Radiance`, `Void.exe`, `ROSA AI`).
+- **Work Showcase (`/#/work`):** 51 interactive showcase demos (30 React interactive mini-sites + 21 HTML/iframe templates) filterable by industry and visual vibe.
+- **Playground (`/#/playground`):** 43 live interactive widgets (19 Games & Simulation, 8 Physics & Particles, 8 Data Visualization, 8 Creative UI & Audio) plus 51 integrated website templates.
+- **Asset Studio (`/#/studio`):** Filterable bento gallery and lightbox indexing 67 thumbnails and 7 project/studio logos (74 indexed assets in `mediaManifest.json`).
+
+## Core Capabilities & Features
+- **Web Systems & Custom CMS:** React/Vite, PHP/MySQL, Three.js/WebGL, GSAP/Lenis, and e-commerce builds.
+- **AI Assistants & Automation:** Offline local LLM & Whisper prototypes (Project ROSA) and the built-in ROSA AI web concierge (`AuraConcierge.jsx`).
+- **Project Estimator & Booking:** Live INR/USD quote builder (`ServicesAndBuilder.jsx`, `OrderBookingModal.jsx`, `orderFormatter.js`) with optional Google Apps Script webhook integration.
+
+## Licensing & Rights
+- Source code and scripts are MIT-licensed (`LICENSE`).
+- Personal portraits, RP monogram, client marks, and esports/studio artwork in `public/` are All Rights Reserved (`NOTICE.md`).

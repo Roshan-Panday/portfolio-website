@@ -1,0 +1,23 @@
+{
+  "name": "Roshan Panday — System Architect & Full-Stack Developer",
+  "short_name": "Roshan Panday",
+  "description": "Portfolio of Roshan Panday — System Architect & Full-Stack Developer. Interactive WebGL scenes, custom CMS platforms, AI systems, 51 showcase demos, and 43 playground widgets.",
+  "start_url": "/portfolio-website/",
+  "scope": "/portfolio-website/",
+  "display": "standalone",
+  "background_color": "#070B16",
+  "theme_color": "#070B16",
+  "icons": [
+    {
+      "src": "/portfolio-website/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/portfolio-website/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

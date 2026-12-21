@@ -1,0 +1,13 @@
+/* TEAM */
+Name: Roshan Panday
+Role: System Architect & Full-Stack Developer
+Location: New Delhi, India
+Contact: pandayroshan99@gmail.com
+GitHub: https://github.com/Roshan-Panday
+Site: https://roshan-panday.github.io/portfolio-website/
+
+/* SITE */
+Last update: 2026-12-21
+Language: English
+Standards: HTML5, CSS3, ES2023, WCAG 2.1
+Stack: React 18, Vite 5, Tailwind CSS v3, Three.js, GSAP, Framer Motion, Lenis, Matter.js, Zustand

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="rp-ring" x1="14%" y1="16%" x2="86%" y2="84%">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="48%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+    <radialGradient id="rp-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.34" />
+      <stop offset="82%" stop-color="#2DD4BF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#040710" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="rp-bg" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#0D1428" />
+      <stop offset="100%" stop-color="#040710" />
+    </radialGradient>
+  </defs>
+
+  <!-- Subtle outer ambient halo -->
+  <circle cx="32" cy="32" r="31" fill="url(#rp-glow)" />
+
+  <!-- Glowing gradient pill border -->
+  <rect x="4" y="7" width="56" height="50" rx="25" ry="25" fill="url(#rp-bg)" stroke="url(#rp-ring)" stroke-width="3.2" />
+
+  <!-- Crisp geometric RP monogram -->
+  <g fill="#F8FAFC">
+    <!-- R -->
+    <path d="M16.5 22.5h7.6c3.8 0 6.2 2.1 6.2 5.4 0 2.5-1.3 4.3-3.5 5l3.9 6.6h-4.1l-3.3-5.9h-3.1v5.9h-3.7V22.5zm3.7 3v5.2h3.7c1.7 0 2.7-.9 2.7-2.6 0-1.7-1-2.6-2.7-2.6h-3.7z" />
+    <!-- P -->
+    <path d="M33.8 22.5h7.4c3.9 0 6.3 2.2 6.3 5.7s-2.4 5.7-6.3 5.7h-3.7v5.6h-3.7V22.5zm3.7 3v5.4h3.5c1.8 0 2.8-1 2.8-2.7s-1-2.7-2.8-2.7h-3.5z" />
+  </g>
+</svg>

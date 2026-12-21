@@ -1,0 +1,637 @@
+{
+  "profile": "assets/img/profile.webp",
+  "camp": "assets/img/camp.webp",
+  "widescreen16x9": [
+    "assets/img/project-thumbnails/16 by 9/1.webp",
+    "assets/img/project-thumbnails/16 by 9/2.webp",
+    "assets/img/project-thumbnails/16 by 9/3.webp",
+    "assets/img/project-thumbnails/16 by 9/4.webp",
+    "assets/img/project-thumbnails/16 by 9/5.webp",
+    "assets/img/project-thumbnails/16 by 9/6.webp",
+    "assets/img/project-thumbnails/16 by 9/7.webp",
+    "assets/img/project-thumbnails/16 by 9/8.webp",
+    "assets/img/project-thumbnails/16 by 9/9.webp",
+    "assets/img/project-thumbnails/16 by 9/10.webp",
+    "assets/img/project-thumbnails/16 by 9/11.webp",
+    "assets/img/project-thumbnails/16 by 9/12.webp",
+    "assets/img/project-thumbnails/16 by 9/bgmi-comeback-live-after-six-years.webp",
+    "assets/img/project-thumbnails/16 by 9/create-a-new-repo.webp",
+    "assets/img/project-thumbnails/16 by 9/delete-repo.webp",
+    "assets/img/project-thumbnails/16 by 9/gangster-mirage-city.webp",
+    "assets/img/project-thumbnails/16 by 9/gta-6-13-years-in-development-and-the-animations-are-unreal.webp",
+    "assets/img/project-thumbnails/16 by 9/gta-6-jason-finds-out-he-s-a-dad-reunites-with-lucia-4k-cutscene.webp",
+    "assets/img/project-thumbnails/16 by 9/gta-6-jason-lucia-hit-up-a-wild-party-in-vice-city.webp",
+    "assets/img/project-thumbnails/16 by 9/gta-6-kordell-confronts-raul-while-lucia-is-playing-double-agent-cutscene.webp",
+    "assets/img/project-thumbnails/16 by 9/gta-6-selling-wrecked-luxury-cars-to-randy.webp",
+    "assets/img/project-thumbnails/16 by 9/how-they-meets.webp",
+    "assets/img/project-thumbnails/16 by 9/luck-spin-10-x-spin.webp",
+    "assets/img/project-thumbnails/16 by 9/minecraft-first-time-adventure-live.webp",
+    "assets/img/project-thumbnails/16 by 9/new.webp",
+    "assets/img/project-thumbnails/16 by 9/pubg-pc-first-time.webp",
+    "assets/img/project-thumbnails/16 by 9/roam-trolls-ranked-mayhem.webp",
+    "assets/img/project-thumbnails/16 by 9/sima-yi-collab-skin.webp",
+    "assets/img/project-thumbnails/16 by 9/sima-yi-stream.webp",
+    "assets/img/project-thumbnails/16 by 9/t4.webp",
+    "assets/img/project-thumbnails/16 by 9/t5.webp",
+    "assets/img/project-thumbnails/16 by 9/t6.webp",
+    "assets/img/project-thumbnails/16 by 9/t7.webp",
+    "assets/img/project-thumbnails/16 by 9/t8.webp",
+    "assets/img/project-thumbnails/16 by 9/t9.webp",
+    "assets/img/project-thumbnails/16 by 9/t10.webp",
+    "assets/img/project-thumbnails/16 by 9/t11.webp",
+    "assets/img/project-thumbnails/16 by 9/t13.webp",
+    "assets/img/project-thumbnails/16 by 9/t14.webp",
+    "assets/img/project-thumbnails/16 by 9/t15.webp",
+    "assets/img/project-thumbnails/16 by 9/t16.webp",
+    "assets/img/project-thumbnails/16 by 9/t17.webp",
+    "assets/img/project-thumbnails/16 by 9/t18.webp",
+    "assets/img/project-thumbnails/16 by 9/t20.webp",
+    "assets/img/project-thumbnails/16 by 9/throw-food-at-animals.webp",
+    "assets/img/project-thumbnails/16 by 9/watch-party.webp"
+  ],
+  "vertical9x16": [],
+  "square1x1": [
+    "assets/img/project-thumbnails/1 by 1/dc1.webp",
+    "assets/img/project-thumbnails/1 by 1/dc2.webp",
+    "assets/img/project-thumbnails/1 by 1/dc3.webp",
+    "assets/img/project-thumbnails/1 by 1/dc4.webp",
+    "assets/img/project-thumbnails/1 by 1/dc5.webp",
+    "assets/img/project-thumbnails/1 by 1/dc6.webp",
+    "assets/img/project-thumbnails/1 by 1/dc7.webp"
+  ],
+  "banner4x1": [
+    "assets/img/project-thumbnails/4 by 1/17c1a68d-6fb8-402d-a6d3-eaaf2a34b9dc.webp",
+    "assets/img/project-thumbnails/4 by 1/62a4be09-ca15-487b-a82a-1182e325c777.webp",
+    "assets/img/project-thumbnails/4 by 1/t12.webp"
+  ],
+  "wide55x9": [
+    "assets/img/project-thumbnails/55 by 9/3rd-party.webp",
+    "assets/img/project-thumbnails/55 by 9/graphics-leauge.webp",
+    "assets/img/project-thumbnails/55 by 9/gta-verse-mod.webp",
+    "assets/img/project-thumbnails/55 by 9/hok-mod.webp",
+    "assets/img/project-thumbnails/55 by 9/hok-offical-creator.webp",
+    "assets/img/project-thumbnails/55 by 9/how-to-play.webp",
+    "assets/img/project-thumbnails/55 by 9/how-to-register.webp",
+    "assets/img/project-thumbnails/55 by 9/point-system.webp",
+    "assets/img/project-thumbnails/55 by 9/quick-command.webp",
+    "assets/img/project-thumbnails/55 by 9/report.webp",
+    "assets/img/project-thumbnails/55 by 9/shoutcasting.webp"
+  ],
+  "certificates": [
+    "assets/img/certificates/cert-bharat-vikas.webp",
+    "assets/img/certificates/cert-iitm.webp",
+    "assets/img/certificates/cisco-cybersecurity.webp",
+    "assets/img/certificates/cisco-hardware.webp",
+    "assets/img/certificates/cisco-networking.webp",
+    "assets/img/certificates/cisco-threat-mgmt.webp",
+    "assets/img/certificates/degree-bca.webp",
+    "assets/img/certificates/degree-mca.webp"
+  ],
+  "logos": [
+    "assets/img/project-logos/juris-logo.webp",
+    "assets/img/project-logos/logo1.webp",
+    "assets/img/project-logos/logo2.webp",
+    "assets/img/project-logos/logo3.webp",
+    "assets/img/project-logos/logo4.webp",
+    "assets/img/project-logos/scorch-logo.webp",
+    "assets/img/project-logos/trt-logo.webp"
+  ],
+  "allThumbnails": [
+    {
+      "path": "assets/img/project-thumbnails/1 by 1/dc1.webp",
+      "title": "Dc1",
+      "width": 960,
+      "height": 960,
+      "ratioGroup": "Square",
+      "folder": "1 by 1"
+    },
+    {
+      "path": "assets/img/project-thumbnails/1 by 1/dc2.webp",
+      "title": "Dc2",
+      "width": 960,
+      "height": 960,
+      "ratioGroup": "Square",
+      "folder": "1 by 1"
+    },
+    {
+      "path": "assets/img/project-thumbnails/1 by 1/dc3.webp",
+      "title": "Dc3",
+      "width": 960,
+      "height": 960,
+      "ratioGroup": "Square",
+      "folder": "1 by 1"
+    },
+    {
+      "path": "assets/img/project-thumbnails/1 by 1/dc4.webp",
+      "title": "Dc4",
+      "width": 960,
+      "height": 960,
+      "ratioGroup": "Square",
+      "folder": "1 by 1"
+    },
+    {
+      "path": "assets/img/project-thumbnails/1 by 1/dc5.webp",
+      "title": "Dc5",
+      "width": 960,
+      "height": 960,
+      "ratioGroup": "Square",
+      "folder": "1 by 1"
+    },
+    {
+      "path": "assets/img/project-thumbnails/1 by 1/dc6.webp",
+      "title": "Dc6",
+      "width": 960,
+      "height": 960,
+      "ratioGroup": "Square",
+      "folder": "1 by 1"
+    },
+    {
+      "path": "assets/img/project-thumbnails/1 by 1/dc7.webp",
+      "title": "Dc7",
+      "width": 960,
+      "height": 960,
+      "ratioGroup": "Square",
+      "folder": "1 by 1"
+    },
+    {
+      "path": "assets/img/project-thumbnails/4 by 1/17c1a68d-6fb8-402d-a6d3-eaaf2a34b9dc.webp",
+      "title": "Discord Banner Artwork",
+      "width": 960,
+      "height": 238,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "4 by 1"
+    },
+    {
+      "path": "assets/img/project-thumbnails/4 by 1/62a4be09-ca15-487b-a82a-1182e325c777.webp",
+      "title": "Discord Banner Artwork",
+      "width": 960,
+      "height": 238,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "4 by 1"
+    },
+    {
+      "path": "assets/img/project-thumbnails/4 by 1/t12.webp",
+      "title": "T12",
+      "width": 960,
+      "height": 240,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "4 by 1"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/1.webp",
+      "title": "1",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/2.webp",
+      "title": "2",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/3.webp",
+      "title": "3",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/4.webp",
+      "title": "4",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/5.webp",
+      "title": "5",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/6.webp",
+      "title": "6",
+      "width": 960,
+      "height": 554,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/7.webp",
+      "title": "7",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/8.webp",
+      "title": "8",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/9.webp",
+      "title": "9",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/10.webp",
+      "title": "10",
+      "width": 686,
+      "height": 386,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/11.webp",
+      "title": "11",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/12.webp",
+      "title": "12",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/bgmi-comeback-live-after-six-years.webp",
+      "title": "Bgmi Comeback Live After Six Years",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/create-a-new-repo.webp",
+      "title": "Create A New Repo",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/delete-repo.webp",
+      "title": "Delete Repo",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/gangster-mirage-city.webp",
+      "title": "Gangster Mirage City",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/gta-6-13-years-in-development-and-the-animations-are-unreal.webp",
+      "title": "Gta 6 13 Years In Development And The Animations Are Unreal",
+      "width": 960,
+      "height": 536,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/gta-6-jason-finds-out-he-s-a-dad-reunites-with-lucia-4k-cutscene.webp",
+      "title": "Gta 6 Jason Finds Out He S A Dad Reunites With Lucia 4k Cutscene",
+      "width": 960,
+      "height": 536,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/gta-6-jason-lucia-hit-up-a-wild-party-in-vice-city.webp",
+      "title": "Gta 6 Jason Lucia Hit Up A Wild Party In Vice City",
+      "width": 960,
+      "height": 536,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/gta-6-kordell-confronts-raul-while-lucia-is-playing-double-agent-cutscene.webp",
+      "title": "Gta 6 Kordell Confronts Raul While Lucia Is Playing Double Agent Cutscene",
+      "width": 960,
+      "height": 536,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/gta-6-selling-wrecked-luxury-cars-to-randy.webp",
+      "title": "Gta 6 Selling Wrecked Luxury Cars To Randy",
+      "width": 960,
+      "height": 536,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/how-they-meets.webp",
+      "title": "How They Meets",
+      "width": 960,
+      "height": 536,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/luck-spin-10-x-spin.webp",
+      "title": "Luck Spin 10 X Spin",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/minecraft-first-time-adventure-live.webp",
+      "title": "Minecraft First Time Adventure Live",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/new.webp",
+      "title": "New",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/pubg-pc-first-time.webp",
+      "title": "Pubg Pc First Time",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/roam-trolls-ranked-mayhem.webp",
+      "title": "Roam Trolls Ranked Mayhem",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/sima-yi-collab-skin.webp",
+      "title": "Sima Yi Collab Skin",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/sima-yi-stream.webp",
+      "title": "Sima Yi Stream",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t4.webp",
+      "title": "T4",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t5.webp",
+      "title": "T5",
+      "width": 960,
+      "height": 548,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t6.webp",
+      "title": "T6",
+      "width": 960,
+      "height": 557,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t7.webp",
+      "title": "T7",
+      "width": 960,
+      "height": 542,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t8.webp",
+      "title": "T8",
+      "width": 960,
+      "height": 539,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t9.webp",
+      "title": "T9",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t10.webp",
+      "title": "T10",
+      "width": 644,
+      "height": 364,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t11.webp",
+      "title": "T11",
+      "width": 960,
+      "height": 547,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t13.webp",
+      "title": "T13",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t14.webp",
+      "title": "T14",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t15.webp",
+      "title": "T15",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t16.webp",
+      "title": "T16",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t17.webp",
+      "title": "T17",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t18.webp",
+      "title": "T18",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/t20.webp",
+      "title": "T20",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/throw-food-at-animals.webp",
+      "title": "Throw Food At Animals",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/16 by 9/watch-party.webp",
+      "title": "Watch Party",
+      "width": 960,
+      "height": 540,
+      "ratioGroup": "Landscape",
+      "folder": "16 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/55 by 9/3rd-party.webp",
+      "title": "3rd Party",
+      "width": 960,
+      "height": 156,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "55 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/55 by 9/graphics-leauge.webp",
+      "title": "Graphics Leauge",
+      "width": 960,
+      "height": 156,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "55 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/55 by 9/gta-verse-mod.webp",
+      "title": "Gta Verse Mod",
+      "width": 960,
+      "height": 156,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "55 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/55 by 9/hok-mod.webp",
+      "title": "Hok Mod",
+      "width": 960,
+      "height": 156,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "55 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/55 by 9/hok-offical-creator.webp",
+      "title": "Hok Offical Creator",
+      "width": 960,
+      "height": 156,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "55 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/55 by 9/how-to-play.webp",
+      "title": "How To Play",
+      "width": 960,
+      "height": 156,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "55 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/55 by 9/how-to-register.webp",
+      "title": "How To Register",
+      "width": 960,
+      "height": 156,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "55 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/55 by 9/point-system.webp",
+      "title": "Point System",
+      "width": 960,
+      "height": 156,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "55 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/55 by 9/quick-command.webp",
+      "title": "Quick Command",
+      "width": 960,
+      "height": 156,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "55 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/55 by 9/report.webp",
+      "title": "Report",
+      "width": 960,
+      "height": 156,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "55 by 9"
+    },
+    {
+      "path": "assets/img/project-thumbnails/55 by 9/shoutcasting.webp",
+      "title": "Shoutcasting",
+      "width": 960,
+      "height": 156,
+      "ratioGroup": "Ultra-Wide",
+      "folder": "55 by 9"
+    }
+  ]
+}
